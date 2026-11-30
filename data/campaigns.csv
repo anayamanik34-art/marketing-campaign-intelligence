@@ -1,0 +1,13 @@
+Date,Campaign,Channel,Audience,Impressions,Clicks,Conversions,Spend,Revenue
+2025-01-03,Winter Launch,Search,New,12000,840,52,620,2480
+2025-01-10,Winter Launch,Social,New,18000,720,34,540,1530
+2025-01-17,Winter Launch,Email,Returning,6500,910,71,180,3195
+2025-02-02,Value Week,Search,Returning,10500,735,64,570,3200
+2025-02-09,Value Week,Social,New,22000,990,43,710,1935
+2025-02-16,Value Week,Email,Returning,7200,1008,83,210,3735
+2025-03-04,Spring Refresh,Search,New,14000,980,61,760,3050
+2025-03-11,Spring Refresh,Social,Returning,19500,780,49,620,2450
+2025-03-18,Spring Refresh,Email,Returning,8100,1053,92,240,4140
+2025-04-01,Member Bonus,Search,Returning,9000,630,57,490,2850
+2025-04-08,Member Bonus,Social,New,16500,660,31,510,1395
+2025-04-15,Member Bonus,Email,Returning,8800,1144,105,260,4725
