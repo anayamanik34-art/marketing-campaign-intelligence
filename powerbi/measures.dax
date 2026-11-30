@@ -1,0 +1,17 @@
+Total Spend = SUM ( Campaigns[Spend] )
+
+Total Impressions = SUM ( Campaigns[Impressions] )
+
+Total Clicks = SUM ( Campaigns[Clicks] )
+
+Total Conversions = SUM ( Campaigns[Conversions] )
+
+Attributed Revenue = SUM ( Campaigns[Revenue] )
+
+CTR = DIVIDE ( [Total Clicks], [Total Impressions] )
+
+CPC = DIVIDE ( [Total Spend], [Total Clicks] )
+
+CPA = DIVIDE ( [Total Spend], [Total Conversions] )
+
+ROAS = DIVIDE ( [Attributed Revenue], [Total Spend] )
