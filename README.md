@@ -54,3 +54,7 @@ Microsoft Excel · Power Query M · Power BI · DAX · CSV.
 ## Business value
 
 Using consistent definitions for CTR, CPC, CPA, and ROAS helps marketing teams compare channels and campaigns without relying on misleading averages of row-level ratios.
+
+## Requirements
+
+Use Microsoft Excel with Power Query or Power BI Desktop to follow the workflows above. The repository provides starter data and formulas, not a packaged workbook or report.
