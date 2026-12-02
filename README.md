@@ -42,3 +42,15 @@ Ratios should be computed from aggregate numerators and denominators, not by ave
 ## Limitations
 
 The sample is synthetic and intentionally small. Attribution windows and campaign definitions vary between platforms; replace the sample with properly documented source data before drawing business conclusions. No Excel workbook or Power BI report file is included; the repository contains starter assets and build instructions.
+
+## Screenshots
+
+No finished Excel workbook or Power BI report screenshot is included. The repository contains sample data, Power Query and DAX starter assets, and build instructions.
+
+## Tech stack
+
+Microsoft Excel · Power Query M · Power BI · DAX · CSV.
+
+## Business value
+
+Using consistent definitions for CTR, CPC, CPA, and ROAS helps marketing teams compare channels and campaigns without relying on misleading averages of row-level ratios.
